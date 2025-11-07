@@ -8,7 +8,7 @@ export default function TicketScreen() {
   const { id } = useParams()
 
   const getUser = () => {
-    axios.get(`http://localhost:3000/users/${id}`)
+    axios.get(`https://congresoticsserver.onrender.com/users/${id}`)
       .then(function (response) {
         console.log(response)
         if (response.status == 200) {

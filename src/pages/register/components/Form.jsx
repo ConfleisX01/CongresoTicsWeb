@@ -30,7 +30,7 @@ export default function Form() {
 
   const createNew = () => {
     const user = new User(name, lastName, email, twitter, job, avatarImage);
-    axios.post("http://localhost:3000/users", user)
+    axios.post("https://congresoticsserver.onrender.com/users", user)
     .then(function (response) {
       if (response.status == 201) {
         alert("Se agrego el participante con exito")

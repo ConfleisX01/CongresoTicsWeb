@@ -10,7 +10,7 @@ export default function PearsonsPage() {
   const [filteredList, setFilteredList] = useState([]);
 
   const getUsers = () => {
-    axios.get("http://localhost:3000/users")
+    axios.get("https://congresoticsserver.onrender.com/users")
       .then(function (response) {
         console.log(response)
         if (response.status == 200) {
